@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bg-radial" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1a0a30" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#0a0a18" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#050510" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orb-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#7c4dff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ff4081" stop-opacity="0.4"/>
+    </linearGradient>
+    <filter id="orb-blur">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="#050510"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <circle cx="1200" cy="400" r="500" fill="url(#orb-grad)" filter="url(#orb-blur)"/>
+  <circle cx="600" cy="700" r="400" fill="url(#orb-grad)" filter="url(#orb-blur)" opacity="0.6"/>
+  <circle cx="1500" cy="800" r="300" fill="url(#orb-grad)" filter="url(#orb-blur)" opacity="0.4"/>
+  <g opacity="0.3">
+    <line x1="0" y1="540" x2="1920" y2="540" stroke="rgba(124,77,255,0.3)" stroke-width="0.5"/>
+    <line x1="960" y1="0" x2="960" y2="1080" stroke="rgba(0,229,255,0.3)" stroke-width="0.5"/>
+  </g>
+</svg>
